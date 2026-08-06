@@ -82,6 +82,4 @@ Busco oportunidades laborales en programación, bases de datos y análisis de in
 
 A largo plazo, mi objetivo es especializarme en Ciencia de Datos y participar en el desarrollo de soluciones basadas en datos que apoyen la toma de decisiones.
 
-## Ubicación
 
-Chile
